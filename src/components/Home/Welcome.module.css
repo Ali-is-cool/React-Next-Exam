@@ -1,0 +1,11 @@
+.welcome {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.title {
+  color: rgb(64, 224, 184);
+  font-size: 45px;
+}
